@@ -1,0 +1,21 @@
+body{
+    margin-top: 100px;
+    margin-left: 150px;
+    background-color: lightgrey;
+}
+#resultado {
+  display: none;
+}
+#place{
+    width: 250px;
+    height: 30px;
+}
+#btn-buscar{
+    font-size: 15px;
+    font-family: 'Courier New', Courier, monospace;
+    border-radius: 200px;
+    padding: 10px;
+    background-color: palegoldenrod;
+    font-weight: bold;
+}
+
